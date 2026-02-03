@@ -1,0 +1,10 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+            <class name="TestScript.ComputerModule"/>
+      <class name="TestScript.ElectronicsModule"/>
+      <class name="TestScript.FashionModule"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

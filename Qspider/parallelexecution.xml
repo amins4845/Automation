@@ -1,0 +1,10 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="learn_TestNG.Bewakoof"/>
+      <class name="learn_TestNG.Myntra"/>
+      <class name="learn_TestNG.Amazon"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

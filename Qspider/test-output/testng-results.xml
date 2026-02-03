@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-03T17:16:04 IST" name="Default suite" finished-at="2026-01-03T17:16:32 IST" duration-ms="27520">
+    <groups>
+    </groups>
+    <test started-at="2026-01-03T17:16:04 IST" name="Default test" finished-at="2026-01-03T17:16:32 IST" duration-ms="27520">
+      <class name="learn_TestNG.ToLearnDataProvider">
+        <test-method signature="Login([Ljava.lang.String;)[pri:0, instance:learn_TestNG.ToLearnDataProvider@6150c3ec]" started-at="2026-01-03T17:16:04 IST" name="Login" data-provider="datasender" finished-at="2026-01-03T17:16:08 IST" duration-ms="3953" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@46044faa]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login([Ljava.lang.String;)[pri:0, instance:learn_TestNG.ToLearnDataProvider@6150c3ec]" started-at="2026-01-03T17:16:08 IST" name="Login" data-provider="datasender" finished-at="2026-01-03T17:16:12 IST" duration-ms="3379" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@1532c619]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login([Ljava.lang.String;)[pri:0, instance:learn_TestNG.ToLearnDataProvider@6150c3ec]" started-at="2026-01-03T17:16:12 IST" name="Login" data-provider="datasender" finished-at="2026-01-03T17:16:16 IST" duration-ms="4292" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@1a78dacd]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login([Ljava.lang.String;)[pri:0, instance:learn_TestNG.ToLearnDataProvider@6150c3ec]" started-at="2026-01-03T17:16:16 IST" name="Login" data-provider="datasender" finished-at="2026-01-03T17:16:20 IST" duration-ms="4289" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@1358b28e]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login([Ljava.lang.String;)[pri:0, instance:learn_TestNG.ToLearnDataProvider@6150c3ec]" started-at="2026-01-03T17:16:20 IST" name="Login" data-provider="datasender" finished-at="2026-01-03T17:16:26 IST" duration-ms="6339" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@19f9d595]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Login([Ljava.lang.String;)[pri:0, instance:learn_TestNG.ToLearnDataProvider@6150c3ec]" started-at="2026-01-03T17:16:26 IST" name="Login" data-provider="datasender" finished-at="2026-01-03T17:16:32 IST" duration-ms="5168" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@7de4a01f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+      </class> <!-- learn_TestNG.ToLearnDataProvider -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
